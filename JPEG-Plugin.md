@@ -1,3 +1,5 @@
+# JPEG 
+
 * Read support for the following JPEG "flavors":
   * All JFIF compliant JPEGs
   * All Exif compliant JPEGs
