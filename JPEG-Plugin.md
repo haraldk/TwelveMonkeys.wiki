@@ -19,6 +19,7 @@
   * Native [`javax_imageio_jpeg_image_1.0`](https://docs.oracle.com/javase/8/docs/api/javax/imageio/metadata/doc-files/jpeg_metadata.html#image) and Standard metadata formats
   * Non-conforming combinations of JFIF, Exif and Adobe markers, using `"unknown"` segments in the
    `"MarkerSequence"` tag for the unsupported segments (for `javax_imageio_jpeg_image_1.0` format)
+  * Supports reading metadata even if stream contains "inconsistent metadata"
 * Extended write support:
   * CMYK JPEGs
   * YCCK JPEGs
