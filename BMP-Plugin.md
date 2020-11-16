@@ -5,4 +5,4 @@
   * RGB, 16, 24 and 32 bit
   * Embedded PNG and JPEG data
   * Windows and OS/2 versions
-* Native and standard metadata format
+* [BMP Native](https://docs.oracle.com/en/java/javase/11/docs/api/java.desktop/javax/imageio/metadata/doc-files/bmp_metadata.html) and standard metadata format
