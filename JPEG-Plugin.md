@@ -16,10 +16,9 @@
   * JFXX thumbnails (JPEG, Indexed and RGB)
   * EXIF thumbnails (JPEG, RGB and YCbCr)
 * Metadata support:
-  * JPEG metadata in both standard and native formats (even if stream contains "inconsistent metadata")
-  * `javax_imageio_jpeg_image_1.0` format (currently as native format, may change in the future)
-  * Non-conforming combinations of JFIF, Exif and Adobe markers, using "unknown" segments in the
-   "MarkerSequence" tag for the unsupported segments (for `javax_imageio_jpeg_image_1.0` format)
+  * Native [`javax_imageio_jpeg_image_1.0`](https://docs.oracle.com/javase/8/docs/api/javax/imageio/metadata/doc-files/jpeg_metadata.html#image) and Standard metadata formats
+  * Non-conforming combinations of JFIF, Exif and Adobe markers, using `"unknown"` segments in the
+   `"MarkerSequence"` tag for the unsupported segments (for `javax_imageio_jpeg_image_1.0` format)
 * Extended write support:
   * CMYK JPEGs
   * YCCK JPEGs
