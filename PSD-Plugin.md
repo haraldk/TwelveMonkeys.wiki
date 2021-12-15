@@ -17,3 +17,4 @@
   * RAW (RGB)
 * Support for "Large Document Format" (PSB)
 * Native and Standard metadata support
+* From 3.8: Limited PSD/PSB write support
