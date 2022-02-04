@@ -22,3 +22,4 @@ Legacy format, allows reading popular image format from the Commodore Amiga ‚ù§Ô
   * Uncompressed
   * RLE (PackBits)
   * RGB8 RLE
+* Standard metadata support
