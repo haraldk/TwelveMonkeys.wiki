@@ -28,5 +28,6 @@
   * Additional support for CCITT T4 and and T6 compressions.
   * Additional support for LZW and JPEG (type 7) compressions
   * Horizontal differencing Predictor (type 2) for LZW, ZLib, Deflate
+  * Multiple images (pages) in one file
 * Native [`javax_imageio_tiff_image_1.0`](https://docs.oracle.com/javase/10/docs/api/javax/imageio/metadata/doc-files/tiff_metadata.html#ImageMetadata) and Standard metadata support
 * From 3.8: Write support for BigTIFF
