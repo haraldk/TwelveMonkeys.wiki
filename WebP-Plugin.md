@@ -1,3 +1,6 @@
-Read support for lossy WebP, using VP8 encoding.
-Read support for lossless WebP and lossy WebP with lossless alpha, using VP8L encoding (from 3.9).
-Limited animation support (ie. frames can be read). 
+Read support for:
+
+* Lossy VP8 encoding
+* Lossless VP8L encoding (from 3.9)
+* Lossy WebP with lossless alpha (from 3.9)
+* Limited animation support (ie. frames can be read)
