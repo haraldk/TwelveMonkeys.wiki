@@ -10,6 +10,7 @@
 * Read support for the following compression types:
   * Uncompressed
   * RLE (PackBits)
+  * ZIP (Deflate) with & without predictor
 * Layer support
   * Image layers only, in all of the above types
 * Thumbnail support
@@ -17,4 +18,4 @@
   * RAW (RGB)
 * Support for "Large Document Format" (PSB)
 * Native and Standard metadata support
-* From 3.8: Limited PSD/PSB write support
+* Limited PSD/PSB write support
