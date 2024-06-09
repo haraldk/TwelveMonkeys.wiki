@@ -22,6 +22,7 @@
   * ICC profiles (ICCProfile)
   * BitsPerSample values up to 16 for most PhotometricInterpretations
   * Multiple images (pages) in one file
+  * Floating point samples, up to 64 bit per sample
 * Read support for the [BigTIFF proposal](https://www.awaresystems.be/imaging/tiff/bigtiff.html).
 * Write support for most "Baseline" TIFF options
   * Uncompressed, PackBits, ZLib and Deflate 
@@ -29,5 +30,5 @@
   * Additional support for LZW and JPEG (type 7) compressions
   * Horizontal differencing Predictor (type 2) for LZW, ZLib, Deflate
   * Multiple images (pages) in one file
+* Write support for BigTIFF
 * Native [`javax_imageio_tiff_image_1.0`](https://docs.oracle.com/javase/10/docs/api/javax/imageio/metadata/doc-files/tiff_metadata.html#ImageMetadata) and Standard metadata support
-* From 3.8: Write support for BigTIFF
