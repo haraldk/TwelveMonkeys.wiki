@@ -21,8 +21,8 @@
   * Planar data (PlanarConfiguration type 2/Planar)
   * ICC profiles (ICCProfile)
   * BitsPerSample values up to 16 for most PhotometricInterpretations
+  * Floating point samples, up to 64 bits per sample
   * Multiple images (pages) in one file
-  * Floating point samples, up to 64 bit per sample
 * Read support for the [BigTIFF proposal](https://www.awaresystems.be/imaging/tiff/bigtiff.html).
 * Write support for most "Baseline" TIFF options
   * Uncompressed, PackBits, ZLib and Deflate 
