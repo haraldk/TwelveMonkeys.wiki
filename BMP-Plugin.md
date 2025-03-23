@@ -17,5 +17,4 @@
   * CUR RGB, 16, 24 and 32 bit
 * ICO Write support
   * Currently only supports `TYPE_4BYTE_ABGR` (work in progress to support more types)
-  * The format itself can only store images up to 256x256 is size (this is a limitation of the format, not the plugin)
-  * For best compatibility, dimensions should be a multiple of 2. [Standard sizes](https://learn.microsoft.com/en-us/windows/apps/design/style/iconography/app-icon-construction) are 16x16, 24x24, 32x32, 64x64 and 256x256.
+  * Note: The format itself can only store images up to 256x256 in size (this is a limitation of the format, not the plugin). For best compatibility, dimensions should be a multiple of 2. [Standard sizes](https://learn.microsoft.com/en-us/windows/apps/design/style/iconography/app-icon-construction) are 16x16, 24x24, 32x32, 64x64 and 256x256.
